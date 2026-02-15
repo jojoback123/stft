@@ -1,0 +1,9 @@
+run_name,seed,stem_type,depths,dims,stem_channels,data_root,num_classes,epochs,batch_size,lr,weight_decay,use_manifest,enabled
+baseline_s42,42,repvgg,"2,2,6,2","96,192,384,768",64,STFT_FasterViT/data/processed/stft_npy,10,50,32,0.001,0.0001,1,1
+stem_mobileone_s42,42,mobileone,"2,2,6,2","96,192,384,768",64,STFT_FasterViT/data/processed/stft_npy,10,50,32,0.001,0.0001,1,1
+stem_acnet_s42,42,acnet,"2,2,6,2","96,192,384,768",64,STFT_FasterViT/data/processed/stft_npy,10,50,32,0.001,0.0001,1,1
+stem_ddb_s42,42,ddb,"2,2,6,2","96,192,384,768",64,STFT_FasterViT/data/processed/stft_npy,10,50,32,0.001,0.0001,1,1
+depth_light_s42,42,repvgg,"1,1,2,1","96,192,384,768",64,STFT_FasterViT/data/processed/stft_npy,10,50,32,0.001,0.0001,1,1
+depth_heavy_s42,42,repvgg,"2,2,8,2","96,192,384,768",64,STFT_FasterViT/data/processed/stft_npy,10,50,32,0.001,0.0001,1,1
+baseline_s3407,3407,repvgg,"2,2,6,2","96,192,384,768",64,STFT_FasterViT/data/processed/stft_npy,10,50,32,0.001,0.0001,1,1
+baseline_s2025,2025,repvgg,"2,2,6,2","96,192,384,768",64,STFT_FasterViT/data/processed/stft_npy,10,50,32,0.001,0.0001,1,1

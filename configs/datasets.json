@@ -1,0 +1,28 @@
+{
+  "datasets": {
+    "CWRU": {
+      "mat_root": "E:/datasets/CWRU_mat",
+      "fs": 12000,
+      "preferred_signal_keys": [
+        "X097_DE_time",
+        "X105_DE_time",
+        "X118_DE_time"
+      ]
+    },
+    "PU": {
+      "mat_root": "STFT_FasterViT/data/raw/PU",
+      "fs": 64000,
+      "preferred_signal_keys": [
+        "vibration",
+        "current",
+        "data"
+      ]
+    }
+  },
+  "segmentation": {
+    "segment_len": 2048,
+    "segment_hop": 512,
+    "max_segments_per_file": 50,
+    "min_signal_len": 2048
+  }
+}

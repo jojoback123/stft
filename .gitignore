@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dataset and generated data
+data/
+
+# Training outputs / checkpoints
+fig/run/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Common generated arrays / artifacts
+*.npy
+*.npz
+
+# Logs
+*.log
