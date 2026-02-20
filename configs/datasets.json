@@ -10,13 +10,12 @@
       ]
     },
     "PU": {
-      "mat_root": "STFT_FasterViT/data/raw/PU",
+      "mat_root": "data/raw/PU",
       "fs": 64000,
       "preferred_signal_keys": [
-        "vibration",
-        "current",
-        "data"
-      ]
+        "Y[0,0].Data[0,6]"
+      ],
+      "only_preferred": true
     }
   },
   "segmentation": {

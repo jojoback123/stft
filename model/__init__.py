@@ -1,1 +1,1 @@
-﻿from .cnn_fastervit import CNNFasterViT
+from .cnn_fastervit import CNNFasterViT, PlainFasterViT, OfficialFasterViT, OfficialTimmModel

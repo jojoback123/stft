@@ -1,0 +1,23 @@
+{
+  "data_root": "data/processed/stft_npy_noise_m4_ri_2ch",
+  "epochs": 100,
+  "batch_size": 16,
+  "lr": 0.0003,
+  "weight_decay": 0.001,
+  "num_workers": 4,
+  "val_ratio": 0.2,
+  "seed": 42,
+  "model_type": "official_timm",
+  "official_model_name": "vit_base_patch16_224",
+  "official_input_size": 224,
+  "num_classes": 6,
+  "in_channels": 2,
+  "save_dir": "results/run",
+  "run_name": "noise_m4_ri_2ch_vit_base_official",
+  "use_manifest": true,
+  "label_smoothing": 0.1,
+  "scheduler": "cosine",
+  "warmup_epochs": 5,
+  "eta_min": 1e-6,
+  "early_stopping_patience": 15
+}

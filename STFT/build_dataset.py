@@ -98,6 +98,7 @@ def main():
         mat_root = Path(dcfg["mat_root"])
         default_fs = float(dcfg["fs"])
         preferred_keys = set(dcfg.get("preferred_signal_keys", []))
+        only_preferred = bool(dcfg.get("only_preferred", False))
 
         if not mat_root.exists():
             print(f"[Skip] {dataset_name} mat_root not found: {mat_root}")
@@ -120,6 +121,12 @@ def main():
                 return any(p.lower() in key_l for p in preferred_keys)
 
             candidates.sort(key=lambda x: (not is_preferred(x[0]), x[0]))
+
+            # If only_preferred is set, discard non-preferred channels entirely.
+            if only_preferred and preferred_keys:
+                candidates = [(k, s) for k, s in candidates if is_preferred(k)]
+                if not candidates:
+                    continue
 
             for key, signal in candidates:
                 n = len(signal)
