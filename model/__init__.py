@@ -1,1 +1,1 @@
-from .cnn_fastervit import CNNFasterViT, PlainFasterViT, OfficialFasterViT, OfficialTimmModel
+from .db_axialformer_v2 import DBAxialFormerV2

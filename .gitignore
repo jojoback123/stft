@@ -11,16 +11,26 @@ env/
 # IDE / OS
 .vscode/
 .idea/
+.cursor/
 .DS_Store
 Thumbs.db
 
-# Dataset and generated data
-data/
+# Dataset and generated data (keep structure, ignore actual data files)
+data/**/*.npy
+data/**/*.npz
+data/**/*.wav
+data/**/*.mp3
+data/**/*.flac
+data/**/*.pt
+data/**/*.pth
+data/**/*.mat
+data/**/*.zip
 
 # Training outputs / checkpoints
 fig/run/
 runs/
 checkpoints/
+results/
 *.pt
 *.pth
 *.ckpt
