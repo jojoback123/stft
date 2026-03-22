@@ -30,7 +30,9 @@ data/**/*.zip
 fig/run/
 runs/
 checkpoints/
-results/
+results/**
+!results/**/
+!results/**/*.png
 *.pt
 *.pth
 *.ckpt
